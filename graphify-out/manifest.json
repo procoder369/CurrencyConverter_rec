@@ -1,0 +1,86 @@
+{
+  "package.json": {
+    "mtime": 1797874137.5965133,
+    "seen": 1797878217.9816213,
+    "ast_hash": "2dfb6ab58a64eae04d258a4cb8b8b4ff",
+    "semantic_hash": "2dfb6ab58a64eae04d258a4cb8b8b4ff"
+  },
+  "src/App.jsx": {
+    "mtime": 1797875487.2417607,
+    "seen": 1797878217.9816213,
+    "ast_hash": "12b427134337d937930e2f0332fb3c5a",
+    "semantic_hash": "12b427134337d937930e2f0332fb3c5a"
+  },
+  "src/api/exchangeApi.js": {
+    "mtime": 1797875255.1697047,
+    "seen": 1797878217.9816213,
+    "ast_hash": "9b9a3566d99aadfdb488caef55f2444a",
+    "semantic_hash": "9b9a3566d99aadfdb488caef55f2444a"
+  },
+  "src/components/AmountInput.jsx": {
+    "mtime": 1797874179.150895,
+    "seen": 1797878217.9816213,
+    "ast_hash": "33868bf8f23425f4502d2eccfd490439",
+    "semantic_hash": "33868bf8f23425f4502d2eccfd490439"
+  },
+  "src/components/CurrencyConverter.jsx": {
+    "mtime": 1797875871.4058945,
+    "seen": 1797878217.9816213,
+    "ast_hash": "45e8dc6c591e26909c51383b208154d3",
+    "semantic_hash": "45e8dc6c591e26909c51383b208154d3"
+  },
+  "src/components/CurrencySelect.jsx": {
+    "mtime": 1797874179.186302,
+    "seen": 1797878217.9816213,
+    "ast_hash": "4d3b262970c542e60c4840d318f703ec",
+    "semantic_hash": "4d3b262970c542e60c4840d318f703ec"
+  },
+  "src/components/ResultCard.jsx": {
+    "mtime": 1797875871.4443798,
+    "seen": 1797878217.9816213,
+    "ast_hash": "c44e0be63e620da872b557571047c75b",
+    "semantic_hash": "c44e0be63e620da872b557571047c75b"
+  },
+  "src/constants/currencies.js": {
+    "mtime": 1797874152.1638644,
+    "seen": 1797878217.9816213,
+    "ast_hash": "17ff55b44ee7ebe1df006f216efa48ce",
+    "semantic_hash": "17ff55b44ee7ebe1df006f216efa48ce"
+  },
+  "src/hooks/useCurrencyConverter.js": {
+    "mtime": 1797874152.2985468,
+    "seen": 1797878217.9816213,
+    "ast_hash": "ec5a60a6fd496baa419946d1384da540",
+    "semantic_hash": "ec5a60a6fd496baa419946d1384da540"
+  },
+  "src/hooks/useExchangeRates.js": {
+    "mtime": 1797874186.1151001,
+    "seen": 1797878217.9816213,
+    "ast_hash": "fc36d5195ba4a965ea593b1961e56a7a",
+    "semantic_hash": "fc36d5195ba4a965ea593b1961e56a7a"
+  },
+  "src/main.jsx": {
+    "mtime": 1797874179.3378894,
+    "seen": 1797878217.9816213,
+    "ast_hash": "e32c10370c7f7964de10373f3793cb60",
+    "semantic_hash": "e32c10370c7f7964de10373f3793cb60"
+  },
+  "src/utils/formatCurrency.js": {
+    "mtime": 1797874152.1989763,
+    "seen": 1797878217.9816213,
+    "ast_hash": "73269f71cd5c89747fc5924cfbabc2c3",
+    "semantic_hash": "73269f71cd5c89747fc5924cfbabc2c3"
+  },
+  "vite.config.js": {
+    "mtime": 1797874137.6310282,
+    "seen": 1797878217.9816213,
+    "ast_hash": "eb98c53348e57a55028f415914969a6b",
+    "semantic_hash": "eb98c53348e57a55028f415914969a6b"
+  },
+  "index.html": {
+    "mtime": 1797874141.056015,
+    "seen": 1797878217.9816213,
+    "ast_hash": "fc46b542e0d5b542f3ce84602910543c",
+    "semantic_hash": "fc46b542e0d5b542f3ce84602910543c"
+  }
+}
