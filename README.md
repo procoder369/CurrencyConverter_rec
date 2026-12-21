@@ -9,6 +9,7 @@ A simple, responsive currency converter built with React and Vite. Pick a source
 - [Vite](https://vitejs.dev/) for development and bundling
 - Plain CSS (`src/index.css`) for styling
 - An exchange rate API accessed through a custom hook
+- For Graphify info visit : https://github.com/Graphify-Labs/graphify
 
 ## Project Structure
 
